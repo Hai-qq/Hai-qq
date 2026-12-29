@@ -17,8 +17,8 @@ Master's student in energy and power engineering at Shanghai Jiao Tong Universit
   <sub>Makes GPU scheduling suggestions checkable: agents propose bounded policies, a deterministic simulator runs them and hard SLOs gate the result. Research stage, not connected to a real cluster.</sub>
 - **[RolloutCheck](https://github.com/Hai-qq/rolloutcheck)** — 检查多轮 LLM rollout 的历史 token 漂移，在 Qwen3-0.6B 真实轨迹和单卡 SGLang/CUDA 上验证过（alpha）。<br>
   <sub>Detects history-token drift in multi-turn LLM rollouts; checked on real Qwen3-0.6B traces and a single-GPU SGLang/CUDA setup (alpha).</sub>
-- **[energy-centre-dispatch](https://github.com/Hai-qq/tb3-energy-centre-dispatch)** — 一道 Terminal-Bench 3 评测任务：让 Agent 修复医院冷热电三联供的日前调度工具。<br>
-  <sub>A Terminal-Bench 3 task: the agent repairs the day-ahead dispatch tool of a hospital trigeneration energy centre.</sub>
+- **[energy-centre-dispatch](https://github.com/Hai-qq/tb3-energy-centre-dispatch)** — 一道按 Terminal-Bench 3 格式写的 RL 环境范例题（非官方）：让 Agent 修复医院冷热电三联供的日前调度工具。<br>
+  <sub>A worked example of an RL environment in Terminal-Bench 3 format (unofficial): the agent repairs the day-ahead dispatch tool of a hospital trigeneration energy centre.</sub>
 
 #### 强化学习 · Reinforcement learning
 
