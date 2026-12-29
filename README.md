@@ -39,11 +39,11 @@ Master's student in energy and power engineering at Shanghai Jiao Tong Universit
 #### 最近更新 · Recently updated
 
 <!-- recent:start -->
+- **[tb3-energy-centre-dispatch](https://github.com/Hai-qq/tb3-energy-centre-dispatch)** · 2026-12-29 — [Report unreadable days and bad time limits as ungraded, not as failures](https://github.com/Hai-qq/tb3-energy-centre-dispatch/commit/25ba43a1f8273ef1cb776839a6b92105c9a56be7)
 - **[weight-access-queries](https://github.com/Hai-qq/weight-access-queries)** · 2026-12-16 — [README: paper-style landing page with overview figure, key results, r…](https://github.com/Hai-qq/weight-access-queries/commit/7879ee06e8a2e5a4dfbb452dcba0cf906a4d2242)
 - **[rolloutcheck](https://github.com/Hai-qq/rolloutcheck)** · 2026-10-24 — [Narrow the pinned-extras note to the cases recorded with them (#2)](https://github.com/Hai-qq/rolloutcheck/commit/564cd22b3f1e5c922325d340f54eb34b286b02be)
 - **[Interlude](https://github.com/Hai-qq/Interlude)** · 2026-10-23 — [build: leave npm's hidden lockfile out of app.asar](https://github.com/Hai-qq/Interlude/commit/26c26147d9d7e5857288b5e625c16d16dbc625f9)
 - **[humanist-frontend](https://github.com/Hai-qq/humanist-frontend)** · 2026-10-23 — [首页重写、一行安装与 reports/ 精简 (#4)](https://github.com/Hai-qq/humanist-frontend/commit/1a584b1d849bde11792a06f13a92e3bc177d39de)
-- **[tb3-energy-centre-dispatch](https://github.com/Hai-qq/tb3-energy-centre-dispatch)** · 2026-10-21 — [Docs: HARDENING's pointer to tasks/ and README's results/ row brought…](https://github.com/Hai-qq/tb3-energy-centre-dispatch/commit/15fc800a5c48e8e348db0ce0337ec7facb629b9f)
 <!-- recent:end -->
 
 #### 荣誉 · Honors
